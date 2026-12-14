@@ -1,0 +1,6 @@
+Product,Category,Target_Group,Billing_Model,Reported_Price_USD,Billing_Period,Monthly_Equiv_USD,Annual_Equiv_USD,Insurance_Eligible,Notes,Source_Citation
+EndeavorRx,Digital Therapeutic (Prescription),Pediatric (8-17),Subscription (Rx),99.00,30 days,99.00,1188.00,FSA/HSA & select commercial plans,First FDA-authorized video-game ADHD treatment,EndeavorRx / GoodRx pricing
+EndeavorOTC,Digital Therapeutic (OTC),Adult (18+),Monthly subscription,25.00,1 month,25.00,300.00,Out-of-pocket / FSA/HSA,Non-prescription adult counterpart to EndeavorRx,EndeavorOTC / CNET pricing
+EndeavorOTC (Annual),Digital Therapeutic (OTC),Adult (18+),Annual subscription,130.00,12 months,10.83,130.00,Out-of-pocket / FSA/HSA,Annual billing saves ~56.7% vs monthly rate,EndeavorOTC / CNET pricing
+Nesplora VR (Entry Tier),VR Neuropsychological Assessment,Clinical Practices (B2B),Quarterly/Monthly tiered plan,110.00,1 month/quarter low tier,36.67,440.00,Clinic software overhead,Virtual classroom (Aula) & executive function assessment; range $110-$330,Nesplora official pricing
+Nesplora VR (High Tier),VR Neuropsychological Assessment,Clinical Practices (B2B),Quarterly/Monthly tiered plan,330.00,1 month/quarter high tier,110.00,1320.00,Clinic software overhead,Higher volume report tier; runs on Meta Quest 2/3/3S hardware,Nesplora official pricing

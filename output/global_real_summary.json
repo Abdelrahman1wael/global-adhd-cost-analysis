@@ -1,0 +1,18 @@
+{
+  "direct_healthcare_median_annual_usd": 2300.0,
+  "societal_median_annual_usd": 15664.0,
+  "us_adult_total_billions_usd": 122.8,
+  "us_multi_cohort_total_billions_usd": 156.0,
+  "vr_digital_monthly_range_usd": [
+    10.83,
+    110.0
+  ],
+  "countries_analyzed": [
+    "Australia",
+    "Denmark",
+    "Germany",
+    "Netherlands",
+    "United Kingdom",
+    "United States"
+  ]
+}

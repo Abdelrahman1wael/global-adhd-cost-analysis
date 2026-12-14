@@ -1,0 +1,17 @@
+{
+  "mena_pooled_prevalence_pct": 10.3,
+  "mena_pooled_ci_95_pct": [
+    8.1,
+    12.9
+  ],
+  "mena_child_adolescent_pct": 10.1,
+  "mena_adult_pct": 13.5,
+  "mena_countries_in_meta_analysis": 20,
+  "mena_total_participants": 850000,
+  "global_direct_annual_range_usd": [
+    1080.0,
+    4250.0
+  ],
+  "vr_b2b_entry_monthly_usd": 36.67,
+  "vr_b2b_high_monthly_usd": 110.0
+}

@@ -1,0 +1,11 @@
+Cohort,Cost_Component,Cost_Category_Group,Annual_Total_Billions_USD,Share_of_Cohort_Pct,Notes,Source_Citation
+Adults (18+),Unemployment,Indirect / Productivity,66.80,54.4,Single largest economic driver across 8.7M US adults with ADHD,Schein et al. (2022) JMCP
+Adults (18+),Workplace Productivity Loss,Indirect / Productivity,28.80,23.4,Absenteeism and presenteeism among employed adults,Schein et al. (2022) JMCP
+Adults (18+),Direct Healthcare Services,Direct Medical,14.30,11.6,Outpatient, inpatient, pharmacy, and comorbidity claims,Schein et al. (2022) JMCP
+Adults (18+),Other Direct Non-Healthcare,Direct Non-Healthcare,12.90,10.6,Criminal justice, accidents, and social services,Schein et al. (2022) JMCP
+Children (5-11),Education & School Services,Direct Non-Healthcare,11.62,59.9,Total cohort burden $19.4B; education ~59.9% of total,Analysis Group / Schein et al. (2022)
+Children (5-11),Healthcare & Other Costs,Direct & Indirect,7.78,40.1,Remaining share of $19.4B pediatric total,Analysis Group / Schein et al. (2022)
+Adolescents (12-17),All Cost Components,Combined Total,13.80,100.0,Total annual US adolescent ADHD economic burden,Analysis Group / Schein et al. (2022)
+Direct Medical Detail,Prescription Medications,Direct Medical Sub-share,0.00,52.0,Typical share (50-55%) of incremental direct medical spend; ~$1347 of $2591 in MEPS adults,NIH / MEPS Direct Medical Expenditure Study
+Direct Medical Detail,Outpatient / Office Visits,Direct Medical Sub-share,0.00,28.0,Typical share (25-30%) of incremental direct medical spend,NIH / MEPS Direct Medical Expenditure Study
+Direct Medical Detail,ER / Inpatient / Other,Direct Medical Sub-share,0.00,20.0,Typical share (15-20%) of incremental direct medical spend,NIH / MEPS Direct Medical Expenditure Study
